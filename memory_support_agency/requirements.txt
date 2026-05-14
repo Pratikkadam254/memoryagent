@@ -1,0 +1,7 @@
+agency-swarm>=0.4.4
+requests>=2.31.0
+python-dotenv>=1.0.0
+pydantic>=2.8.0
+mem0ai>=0.1.65
+openai>=1.6.0
+pydantic-ai-slim[openai]>=0.0.35
